@@ -3825,10 +3825,6 @@
 		(at 156.21 137.16)
 		(uuid "b5c19086-9f84-4458-8564-fcea6c3cd21a")
 	)
-	(no_connect
-		(at 156.21 134.62)
-		(uuid "bba1ddd7-56f5-42fa-b854-6c2ed371a59f")
-	)
 	(wire
 		(pts
 			(xy 76.2 82.55) (xy 76.2 76.2)
@@ -5048,6 +5044,54 @@
 		(uuid "5220be62-3dc8-49d7-af77-6c929d17efcf")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 229.8314 142.24 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
+	(global_label "IRQ"
+		(shape input)
+		(at 156.21 134.62 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "681681f1-7e52-4cfe-bcd7-fade2c4b1b13")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 150.0195 134.62 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+	)
+	(global_label "IRQ"
+		(shape input)
+		(at 28.575 122.555 0)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "68968df9-161d-43a9-b939-4580c6c1a33d")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 34.7655 122.555 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7694,85 +7738,6 @@
 			(project "LR1121IMLTRT Integration"
 				(path "/10f0bac4-2c11-4fcd-a869-769a02c7c343"
 					(reference "C7")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:GND")
-		(at 28.575 122.555 90)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "424540dd-f72d-48da-85ee-f656c29ddad0")
-		(property "Reference" "#PWR039"
-			(at 34.925 122.555 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "GND"
-			(at 31.75 122.5549 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Footprint" ""
-			(at 28.575 122.555 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 28.575 122.555 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 28.575 122.555 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "d9b7281e-a089-4ca4-8db8-d3810aebb29f")
-		)
-		(instances
-			(project "LR1121IMLTRT Integration"
-				(path "/10f0bac4-2c11-4fcd-a869-769a02c7c343"
-					(reference "#PWR039")
 					(unit 1)
 				)
 			)
