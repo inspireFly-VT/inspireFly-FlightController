@@ -211,7 +211,7 @@
       ],
       "track_widths": [
         0.0,
-        0.305816,
+        0.2916,
         0.5
       ],
       "tuning_pattern_settings": {
@@ -759,7 +759,7 @@
         "uuid": "10f0bac4-2c11-4fcd-a869-769a02c7c343"
       }
     ],
-    "used_designators": "#PWR1-42,C19ALT1,D1,ABS07\\-LR\\-32.768KHZ\\-6\\-1\\-T1,R1-5,Ce1,C1-31,FB1,Crystal1,J1-3,L1-16,L5ALT1,SW1,U1-3,Y1-2",
+    "used_designators": "#PWR1-42,C19ALT1,D1-2,ABS07\\-LR\\-32.768KHZ\\-6\\-1\\-T1,R1-5,Ce1,C1-31,FB1,Crystal1,J1-3,L1-16,L5ALT1,SW1,U1-3,Y1-2",
     "variants": []
   },
   "sheets": [
